@@ -1,0 +1,21 @@
+{
+  "id": "map-1797872028332-siwlds",
+  "name": "piani interni",
+  "mapFilePath": "atlas-vtt/assets/piani_interni_1797872028330_s8wkyp.jpg",
+  "tags": [],
+  "collection": "Default",
+  "createdAt": 1797872028332,
+  "modifiedAt": 1797872028332,
+  "atlasRecord": {
+    "format": 1,
+    "type": "map",
+    "name": "piani interni",
+    "mapFilePath": "atlas-vtt/assets/piani_interni_1797872028330_s8wkyp.jpg",
+    "collection": "Default",
+    "tags": [],
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/piani_interni_1797872028330_s8wkyp-6c327a91.webp",
+    "id": "map-1797872028332-siwlds",
+    "createdAt": 1797872028332,
+    "modifiedAt": 1797872028332
+  }
+}

@@ -1,9 +1,9 @@
 {
 	"nodes":[
 		{"id":"932fb11ec26fdb8d","type":"text","text":"# **VELOCITA' NAVI:**\nIn media, un veliero ha una velocita' di crociera di 16 nodi.\nRicorda che 1 nodo = 1 nautical mph\n\nPer semplicita', facciamo che 1 naut mile = 1 mile.\nIn realta' sarebbe:\n- 1 nautical mile = 1.852 km\n- 1 mile = 1.609 km\nUseremo il valore del miglio terrestre per comodita'","x":2720,"y":380,"width":562,"height":320,"color":"#00fbff"},
-		{"id":"c846a3b208c18090","type":"file","file":"Campagne/Xyvalar/Roba utile/xyvalar_timeline.png","x":-819,"y":-640,"width":2880,"height":960},
+		{"id":"c846a3b208c18090","type":"file","file":"campaign-assets/xyvalar/img/xyvalar_timeline.png","x":-819,"y":-640,"width":2880,"height":960},
 		{"id":"4e349633cb1f4159","type":"text","text":"Mano a mano che i Naevaris acquistano potere, sempre piu' persone vengono raggiunte e toccate dal loro potere, venendo dotati di poteri magici e potenziati.\nAd esempio in mare gira una ciurma di pirati che sbuca dal mare tipo olandese volante pk hanno fatto un accordo con i Naevaris di seminare il caos nel mondo per assisterli con il loro ritorno in cambio dell'immortalita'.\nSu questa nave, che poi sarebbe la [[Campagne/Xyvalar/Worldbuilding/Worldbuilding#**Nightreaver**|Nightreaver]], c'e' una specie di bardo che canta e, in base alla canzone che canta, il mare e il cielo rispondono di conseguenza","x":2120,"y":-640,"width":560,"height":340,"color":"6"},
-		{"id":"54d2f5e71af46f31","type":"file","file":"Campagne/Xyvalar/Mondo/xyvalar_fisica.jpg","x":-1434,"y":380,"width":4110,"height":3090}
+		{"id":"54d2f5e71af46f31","type":"file","file":"maps/xyvalar/xyvalar_fisica.jpg","x":-1434,"y":380,"width":4110,"height":3090}
 	],
 	"edges":[]
 }

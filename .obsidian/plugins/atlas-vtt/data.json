@@ -3,7 +3,10 @@
     "completed": {
       "welcome": true,
       "dashboard": true,
-      "assets": true
+      "assets": true,
+      "map": true,
+      "online": true,
+      "palette": true
     }
   },
   "diceColour": "accent",

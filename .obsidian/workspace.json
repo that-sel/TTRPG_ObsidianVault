@@ -4,7 +4,7 @@
     "type": "split",
     "children": [
       {
-        "id": "862e83764e39123b",
+        "id": "704763239dbf8677",
         "type": "tabs",
         "children": [
           {
@@ -20,11 +20,11 @@
         ]
       },
       {
-        "id": "ff89463b282e351f",
+        "id": "862e83764e39123b",
         "type": "tabs",
         "children": [
           {
-            "id": "16e0767f1512ee65",
+            "id": "7acd6fb0358a6485",
             "type": "leaf",
             "state": {
               "type": "pdf",
@@ -38,7 +38,7 @@
         ]
       },
       {
-        "id": "e9266cda1b8da46f",
+        "id": "0ab0e5d0dc8dea7d",
         "type": "tabs",
         "children": [
           {
@@ -123,8 +123,7 @@
               "title": "Bookmarks"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -230,25 +229,39 @@
       "command-palette:Open command palette": false,
       "bases:Create new base": false,
       "atlas-vtt:Display image on player view": false,
-      "atlas-vtt:Open Atlas VTT": false
+      "atlas-vtt:Open Atlas VTT": false,
+      "atlas-books:Show books in Atlas VTT": false
     }
   },
-  "active": "eccaccb74dc738f8",
+  "active": "7acd6fb0358a6485",
   "lastOpenFiles": [
+    "campaign-assets/xyvalar/img/bandiere/bandiera_auroria.png",
+    "atlas-vtt/campaigns/Xyvalar/cose utili/Size Chart.md",
+    "campaign-assets/xyvalar/img/xyvalar_timeline.png",
+    "atlas-vtt/campaigns/Xyvalar/cose utili/D&D Shop Catalog.pdf",
+    "atlas-vtt/campaigns/Xyvalar/worldbuilding/Timeline + appunti random.canvas",
+    "atlas-vtt/campaigns/Xyvalar/worldbuilding/Veylthar.md",
+    "atlas-vtt/campaigns/Xyvalar/worldbuilding/Worldbuilding.md",
+    "maps/xyvalar/xyvalar_cities.jpg",
+    "maps/burgow",
+    "maps/xyvalar",
+    "maps",
+    "atlas-vtt/collections/Default/books/D&D/Espansioni",
+    "atlas-vtt/collections/Default/books/D&D",
+    "atlas-vtt/collections/Default/books/Daggerheart",
+    "atlas-vtt/collections/Default/books",
+    "atlas-vtt/collections/Default/maps/map-1797874903611-6nnwpq.json",
+    "atlas-vtt/collections/Default/maps/map-1797874903611-3ozcll.json",
+    "atlas-vtt/assets/thumbnails/xyvalar_cities_1797874903605_mt6f9c-c476c63d.webp",
+    "atlas-vtt/assets/xyvalar_cities_1797874903605_mt6f9c.jpg",
+    "atlas-vtt/assets/thumbnails/xyvalar_fisica_1797874903596_3b5j24-92d69e39.webp",
+    "atlas-vtt/assets/xyvalar_fisica_1797874903596_3b5j24.jpg",
+    "campaign-assets/xyvalar/img/Nightreaver.jpg",
+    "campaign-assets/xyvalar/img/bandiere/bandiera_nordfell.png",
+    "atlas-vtt/campaigns/Burgow/worldbuilding/Lore (DM).md",
+    "atlas-vtt/assets/Assassin_1797633534708_tyfs6d.webp",
     "manuali/D&D/appunti/Manuale del DM/Piani di Esistenza.md",
-    "manuali/D&D/manuali/Guida del Dungeon Master.pdf",
     "2026-12-19.md",
-    "atlas-vtt/assets/thumbnails/Occultist_1797633534712_jj2g2s-70275936.webp",
-    "atlas-vtt/assets/thumbnails/Assassin_1797633534708_tyfs6d-ec049510.webp",
-    "atlas-vtt/assets/thumbnails/Knight_1797633534705_itbxy6-7673b301.webp",
-    "atlas-vtt/assets/thumbnails/Wizard_1797633534702_yi1ewx-4e4b7917.webp",
-    "atlas-vtt/assets/thumbnails/Warlock_1797633534700_2dns7o-3d11f68b.webp",
-    "atlas-vtt/assets/thumbnails/Rogue_1797633534698_x9bggp-708272ce.webp",
-    "atlas-vtt/assets/thumbnails/Ranger_1797633534696_wylhog-30f6d764.webp",
-    "atlas-vtt/assets/thumbnails/Fighter_1797633534689_f2he0o-785e7bf8.webp",
-    "atlas-vtt/assets/thumbnails/Paladin_1797633534693_zxgzt7-6b3972c1.webp",
-    "atlas-vtt/assets/thumbnails/Cleric_1797633534684_psmgd4-b17c37c7.webp",
-    "atlas-vtt/assets/thumbnails",
     "Oggetti Homebrew/Salvatempo.md",
     "Oggetti Homebrew/Moneta del Tutto o Nulla.md",
     "Oggetti Homebrew/Maschera Polivocale.md",
@@ -259,19 +272,10 @@
     "Cose da fare in sessione 0.md",
     "bracciale.md",
     "atlas-vtt/campaigns/Xyvalar/Untitled.md",
-    "atlas-vtt/campaigns/Xyvalar/cose utili",
-    "atlas-vtt/campaigns/Xyvalar/misc",
-    "atlas-vtt/campaigns/Xyvalar/mostri homebrew",
-    "atlas-vtt/campaigns/Xyvalar/cose utili/Size Chart.md",
-    "atlas-vtt/campaigns/Xyvalar/cose utili/D&D Shop Catalog.pdf",
     "atlas-vtt/campaigns/Xyvalar/worldbuilding/Calendario di Xyvalar.md",
     "atlas-vtt/campaigns/Burgow/worldbuilding/Timeline and misc notes.canvas",
-    "atlas-vtt/campaigns/Xyvalar/worldbuilding",
     "atlas-vtt/campaigns/Burgow/sessioni/Sessione 0.md",
-    "atlas-vtt/campaigns/Burgow/sessioni",
-    "atlas-vtt/campaigns/Burgow/worldbuilding",
     "atlas-vtt/campaigns/Burgow/Untitled.md",
-    "atlas-vtt/campaigns/Xyvalar/campaign.json",
     "_Appunti Manuali/D&D/Manuale del DM/Piani di Esistenza.md",
     "_Appunti Manuali/Daggerheart/Creazione personaggio.md",
     "Campagne/Xyvalar-uni/Timeline + appunti random.canvas",

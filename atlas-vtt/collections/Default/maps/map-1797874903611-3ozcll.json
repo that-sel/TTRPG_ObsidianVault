@@ -1,0 +1,25 @@
+{
+  "id": "map-1797874903611-3ozcll",
+  "name": "xyvalar fisica",
+  "mapFilePath": "atlas-vtt/assets/xyvalar_fisica_1797874903596_3b5j24.jpg",
+  "tags": [
+    "Xyvalar"
+  ],
+  "collection": "Default",
+  "createdAt": 1797874903611,
+  "modifiedAt": 1797874915338,
+  "atlasRecord": {
+    "format": 1,
+    "type": "map",
+    "name": "xyvalar fisica",
+    "mapFilePath": "atlas-vtt/assets/xyvalar_fisica_1797874903596_3b5j24.jpg",
+    "collection": "Default",
+    "tags": [
+      "Xyvalar"
+    ],
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/xyvalar_fisica_1797874903596_3b5j24-92d69e39.webp",
+    "id": "map-1797874903611-3ozcll",
+    "createdAt": 1797874903611,
+    "modifiedAt": 1797874915338
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "map-1797874903611-6nnwpq",
+  "name": "xyvalar cities",
+  "mapFilePath": "atlas-vtt/assets/xyvalar_cities_1797874903605_mt6f9c.jpg",
+  "tags": [
+    "Xyvalar"
+  ],
+  "collection": "Default",
+  "createdAt": 1797874903611,
+  "modifiedAt": 1797874915338,
+  "atlasRecord": {
+    "format": 1,
+    "type": "map",
+    "name": "xyvalar cities",
+    "mapFilePath": "atlas-vtt/assets/xyvalar_cities_1797874903605_mt6f9c.jpg",
+    "collection": "Default",
+    "tags": [
+      "Xyvalar"
+    ],
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/xyvalar_cities_1797874903605_mt6f9c-c476c63d.webp",
+    "id": "map-1797874903611-6nnwpq",
+    "createdAt": 1797874903611,
+    "modifiedAt": 1797874915338
+  }
+}

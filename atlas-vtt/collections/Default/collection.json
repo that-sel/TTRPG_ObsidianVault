@@ -8,6 +8,11 @@
       "id": "class",
       "name": "Class",
       "group": "tokens"
+    },
+    "maps:xyvalar": {
+      "id": "xyvalar",
+      "name": "Xyvalar",
+      "group": "maps"
     }
   },
   "settings": {
